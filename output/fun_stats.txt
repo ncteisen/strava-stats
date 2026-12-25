@@ -1,10 +1,10 @@
 Fun Strava Statistics
 ====================
 
-Total Activities: 2452
-Total Distance (miles): 22768.12
-Total Moving Time (hours): 2602.60
-Total Elevation Gain (feet): 1823553.54
+Total Activities: 2457
+Total Distance (miles): 22793.26
+Total Moving Time (hours): 2607.10
+Total Elevation Gain (feet): 1825138.18
 Average Speed (mph): 7.65
 Most Active Day: Wednesday
 Most Active Hour: 16:00
